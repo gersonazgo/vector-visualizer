@@ -1,0 +1,19 @@
+[project]
+name = "vector-visualizer"
+version = "0.1.0"
+description = "Store text chunks in a vector database, visualize embedding clusters, and run similarity searches"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-chroma",
+    "langchain-huggingface",
+    "langchain-community",
+    "langchain-text-splitters",
+    "tiktoken",
+    "plotly",
+    "scikit-learn",
+    "numpy",
+    "python-dotenv",
+    "ipykernel",
+    "sentence-transformers>=5.3.0",
+    "nbformat>=5.10.4",
+]
