@@ -67,3 +67,7 @@ OPENAI_API_KEY=your_key_here
 ```
 
 Then in the notebook, uncomment the OpenAI lines and comment out the HuggingFace line.
+
+## Credits
+
+The visualization approach in this notebook is based on work by **[Ed Donner](https://github.com/ed-donner)**. The original notebook used a similar LangChain + Chroma + t-SNE + Plotly stack for embedding visualization. This project adapts the concept with synthetic data to illustrate semantic disambiguation of the word "bank".
