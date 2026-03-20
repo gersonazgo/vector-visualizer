@@ -8,6 +8,10 @@ We built 10 synthetic documents: 5 about **river banks** (erosion, ecosystems, f
 
 ![concept](https://img.shields.io/badge/concept-embeddings%20%7C%20vector%20DB%20%7C%20RAG-blue)
 
+Blue = river banks (nature) · Orange = financial banks (institutions)
+
+![2D t-SNE visualization](images/chart.png)
+
 ## What you'll learn
 
 | Notebook part | Concept | What happens |
@@ -25,7 +29,14 @@ uv sync
 
 Open `vector_visualizer.ipynb` and run all cells.
 
-No API key required — the default embedding model (`all-MiniLM-L6-v2`) runs locally via sentence-transformers.
+Set your HuggingFace token (free, [create one here](https://huggingface.co/settings/tokens)):
+
+```bash
+# in your .env file
+HF_TOKEN=your_token_here
+```
+
+No paid API required — the default embedding model (`all-MiniLM-L6-v2`) runs locally via sentence-transformers.
 
 ## Project structure
 
